@@ -12,13 +12,13 @@
 
 <br />
 
-I'm a passionate Full Stack Web Developer. I enjoy UI development and bringing web app ideas to life, I've developed 20+ personal projects and am currently expanding my skills to become a Full Stack Developer.
+I'm a passionate Full Stack Web Developer. I enjoy UI development and bringing web app ideas to life, I've developed 20+ personal projects and am expanding my skills to become a Full Stack Developer.
 
 <br />
 
 - 🌱 Currently learning React & Other Web Technologies
-- 📄 Find my Resume/CV <a href="https://myportfoliomk1.netlify.app/assets/pdf/mypdf.pdf">Here</a>
-- 🌐 Here is my <a href="https://myportfoliomk1.netlify.app/">Portfolio</a>
+- 📄 Find my Resume/CV <a href="https://drive.google.com/file/d/1lx5VRd4mRdrICPqFiuoS4eHPh-UBlZmd/view?usp=sharing">Here</a>
+- 🌐 Here is my <a href="https://portfoliomk1.vercel.app/">Portfolio</a>
 - 📫 How to reach me <a href="mailto: Muzaffarhassan64@gmail.com"> Muzaffarhassan64@gmail.com </a>
 
 <br />
@@ -52,7 +52,6 @@ I'm a passionate Full Stack Web Developer. I enjoy UI development and bringing w
 <a href="mailto: Muzaffarhassan64@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.instagram.com/muzaffarhassan64/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://www.facebook.com/Juggernaut911/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://twitter.com/MaxxKhan64" ><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 
 
 ### 👱 Visitors count
