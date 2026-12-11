@@ -16,7 +16,7 @@ I'm a passionate Full Stack Web Developer. I enjoy UI development and bringing w
 
 <br />
 
-- 🌱 Currently learning React & Other Web Technologies
+- 🌱 Currently learning Ai 
 - 📄 Find my Resume/CV <a href="https://drive.google.com/file/d/1lx5VRd4mRdrICPqFiuoS4eHPh-UBlZmd/view?usp=sharing">Here</a>
 - 🌐 Here is my <a href="https://portfoliomk1.vercel.app/">Portfolio</a>
 - 📫 How to reach me <a href="mailto: Muzaffarhassan64@gmail.com"> Muzaffarhassan64@gmail.com </a>
@@ -58,7 +58,3 @@ I'm a passionate Full Stack Web Developer. I enjoy UI development and bringing w
 
 ![](https://komarev.com/ghpvc/?username=devMuzaffar&style=for-the-badge)
 
-### Stats
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=devMuzaffar&theme=codeSTACKr)](https://github.com/anuraghazra/github-readme-stats)
-![My GitHub stats](https://github-readme-stats.vercel.app/api?username=devMuzaffar&show_icons=true&theme=codeSTACKr)
